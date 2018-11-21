@@ -1,7 +1,9 @@
 # ACERCA DE:
-Esta aplicacion utiliza la API Graph  de Facebook para implementar ciertas funcionalidades en el proyecto.
+Esta aplicación utiliza la API Graph  de Facebook para implementar ciertas funcionalidades en el proyecto.
 
-# Proyecto:
+# PROYECTO:
+![DiagramaDeFlujo](https://github.com/GitHub/fbcmd4j/Images/DiagramaDeFlujo.png)
 
+# GUÍAS:
         
       
